@@ -1,0 +1,113 @@
+.container 
+{
+    display: flex;
+    flex-direction: row;
+    border: 5px dashed blueviolet;
+    background-color: lightblue;    
+    justify-content:space-around;
+    height: 250px;
+    align-items: stretch;
+}
+
+.container li 
+{
+    /*flex-grow: 1;*/
+    margin-top: 5px;
+    margin-bottom: 2px;
+    margin-right: 8px;
+    background-color: aliceblue;
+    list-style-type: none;
+    font-size: 25px;
+    
+}
+
+.img{
+    width: 200px;
+
+}
+
+.left{
+    float: left;
+}
+
+.right{
+    float: right;
+}
+
+.img-container li{
+    display: inline-block;
+    width: 32%;
+    padding: 10px;
+
+}
+
+.img-container{
+    text-align: center;
+    margin-top: 20px;
+    width: 100%;
+
+}
+
+.img-container img{
+    width: 80%;
+    display: inline-block;
+    transition: .25s;
+}
+
+.img-container ul li{
+    list-style-type: none;
+}
+
+.Inline-img img{
+    width: 250px;
+    display: inline-block;
+    border-radius: 15px;
+    text-align: center;
+    transform: scale(0.95);
+    transition: .2s;
+    max-width: 35%;
+}
+
+.Inline-img img:hover{
+    transform: scale(1);
+}
+
+
+.square{
+    width: 90px;
+    height: 90px;
+    margin: 30px auto;
+    background-color: rgb(69, 71, 165);
+    animation-name: spin;
+    animation-duration: 4s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+@keyframes spin{
+    0%{transform: rotate(0deg);}
+    25%{background-color: yellow;}
+    100%{transform: rotate(360deg);}
+}
+
+.inline-videos
+{
+    display: block;
+    border-radius: 20px;
+    text-align: center;
+    margin: 10px;
+    
+    
+}
+
+.inline-videos video{
+    margin: 100px;
+    border-radius: 20px;
+}
+
+.inline-audio{
+    display: block;
+    text-align: center;
+    margin: 30px;
+}
